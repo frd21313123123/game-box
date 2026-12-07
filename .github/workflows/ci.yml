@@ -79,6 +79,7 @@ jobs:
           name: game-box-windows-x64
           path: dist/game-box-windows-x64.zip
           if-no-files-found: error
+          retention-days: 1
 
   # Publishes the build. On the default branch it becomes the Latest release,
   # unless a newer build has already been published (runs are never cancelled,
